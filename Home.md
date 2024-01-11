@@ -9,4 +9,6 @@ Pages:
 
 [External resources](https://github.com/DeflectoMC/Multiplayer-Possible/wiki/External-resources)
 
+[Server Safety & Precautions Guidebook](https://github.com/DeflectoMC/Multiplayer-Possible/wiki/Server-Safety-&-Precautions-Guidebook)
+
 [Further reading](https://github.com/DeflectoMC/Multiplayer-Possible/wiki/Further-reading)
