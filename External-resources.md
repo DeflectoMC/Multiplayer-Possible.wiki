@@ -1,4 +1,4 @@
-## Other Resources
+## External Resources
 
 Check if you're on a Symmetric NAT, Normal NAT or otherwise in 0.5 seconds using this link:
 - https://tomchen.github.io/symmetric-nat-test/
