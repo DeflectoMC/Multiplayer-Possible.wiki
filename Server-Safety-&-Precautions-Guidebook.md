@@ -1,6 +1,6 @@
 # A note:
 
-### The risks of hosting your own server, or of renting a server, are talked about on this page. The majority of people never deal with these risks, so you don't have to worry that much, but it's worth mentioning for some people.
+### The risks of hosting your own server, and of renting an external server, are talked about on this page. The majority of people never deal with these risks, so you don't have to worry that much, and thus I hope you enjoy yourself and put these risks into proper perspective.
 
 ### This also isn't any legal advice, it's simply my best knowledge.
 
@@ -16,17 +16,27 @@ Modrinth, SpigotMC, and Bukkit.org are all places where they check for viruses, 
 
 If you want just one plugin that can do the most things with the least amount of risks, I recommend [Skript](https://github.com/SkriptLang/Skript) and then downloading some scripts for /spawn, /tpa, etc. Almost anything that can be done with a plugin can be done using a "skript".
 
-By default, Skript files (.sk) can't access any files on your computer or the Java Virtual Machine (JVM), so if you use Skript without addons, you are keeping your server safer from danger, and making sure custom code that runs can only change the gameplay experience, not your PC.
+By default, Skript files (.sk) can't access any files on your computer or the Java Virtual Machine (JVM).
+
+If you use Skript **without addons**, you are keeping your server safer from danger, and making sure custom code that runs can only change the gameplay experience, not your PC.
 
 You can also run a Docker instance, VirtualBox, or another virtual machine if Skript isn't your choice and you'd like to be extra safe with plugins.
 
-## Alternative methods of self hosting
+## Alternative methods of self hosting (in comparison to Multiplayer-Possible)
 
-UPnP is a commonly talked about alternative, however it has been covered by experts as being a major security risk, and I don't recommend it at all. The protocol itself is broken, and it is disabled by default on most wifis for a reason. Don't use it (it's probably disabled for you too).
+UPnP is a commonly talked about alternative, however it has been covered by experts as being a major security risk, and I don't recommend it at all. The protocol itself is broken, and it is disabled by default on most wifis for a reason. **Don't use it at all** (it's probably disabled for you too).
 
 Port forwarding allows any bot on the internet to join your server's network, which could potentially leave your wifi open to temporary denial of service attacks. However, that's about the only main risk to port forwarding, and it works without users needing to run programs to join. Port forwarding is more secure than UPnP, however you would need to get the network admin to port forward.
 
-Connection wise, using Multiplayer-Possible is safer than port forwarding as only the people you allow to join can connect. Multiplayer-Possible also does not require any special access or network admin privileges; it works based off of internet fundamentals that let you connect to places outside your home in the first place.
+Connection wise, using Multiplayer-Possible is safer than port forwarding as only the players you specifically allow to join can connect. Multiplayer-Possible also does not require any special access or network admin privileges; it works based off of internet fundamentals that let you connect to places outside your home in the first place.
+
+You can also use a tunneling service, like ngrok or pinggy.io.
+
+However, these will be limited for their free plans, as their companies need to make up for their costs somehow.
+
+A monthly subscription to a reverse proxy tunnel will let you host a server at home while giving you a fake IP that protects your real IP.
+
+Players can still discover your IP address on the free version of Pinggy, however you have to put that into perspective- by itself your IP address reveals your rough location (i.e. town or city), not everything about you.
 
 
 ## Alternatives to self hosting
@@ -35,8 +45,14 @@ If hosting at home doesn't work for you, you are fine to use another service suc
 
 Any hosting company has to find a way to make up for the costs, and can't run an infinite amount of servers at once.
 
-Aternos is free forever and runs via ads, however the server closes after 5 minutes of nobody being online the server. You also get 1GB of RAM.
+Aternos is free forever and runs via ads, however the server closes after 5 minutes of nobody being online, after which you'll have to start it up from console again. You also get 1GB of RAM.
 
-It has the most people playing on it currently with 41,000 players online according to their website as of writing this.
+It has the most people playing on it currently, with 41,000 players online according to their website as of writing this.
 
-**If you are using an external hosting service, make sure not to give out your server's console password to strangers.**
+I recommend it for a small group of friends, but not a public server that needs to be up for longer than that.
+
+**Note: If you are using an external hosting service, make sure not to give out your server's console password to strangers.**
+
+It's sad enough to say, but I've seen people occasionally telling me how they got locked out of a server they're renting because someone changed their password.
+
+If that ever happens to you, make sure to report it to the hosting company, and see if you can click Reset Password using your email address.
