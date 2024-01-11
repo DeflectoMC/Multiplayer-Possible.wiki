@@ -36,7 +36,7 @@ You can also run a Docker instance, VirtualBox, or another virtual machine if Sk
 
 ## Alternative methods of self hosting (in comparison to Multiplayer-Possible)
 
-UPnP is a commonly talked about alternative, however it has been covered by experts as being a major security risk, and I don't recommend it at all. The protocol itself is broken, and it is disabled by default on most wifis for a reason. **Don't use it at all** (it's probably disabled for you too).
+**UPnP is a commonly talked about alternative, however it has been covered by experts as being a major security risk, and I don't recommend it at all.** The protocol itself is broken, and it is disabled by default on most wifis for a reason. **Don't use it at all (it's probably disabled for you too)**.
 
 Port forwarding allows any bot on the internet to join your server's network, which could potentially leave your wifi open to temporary denial of service attacks. However, that's about the only main risk to port forwarding when it comes to using it for video game ports; and it works without users needing to run programs to join. Port forwarding is more secure than UPnP, however you would need to get the network admin to port forward.
 
