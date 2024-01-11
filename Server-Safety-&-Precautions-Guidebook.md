@@ -61,4 +61,4 @@ If that ever happens to you, make sure to report it to the hosting company, and 
 
 These are risks that every server owner has to know about, however there are still thousands of Minecraft servers that are run safely and successfully, and it is possible for you to run one relatively safely too if you follow the right precautions.
 
-Risks can vary from major to minor, and just because there is "a risk" doesn't mean it's not limited in what it can do. The majority of these risks mentioned (besides UPnP and plugin safety) only have certain effects and can't go any further beyond that.
+Risks can vary from major to minor, and just because there is "a risk" doesn't mean it's not limited in what it can do. The majority of these risks mentioned (besides that you shouldn't use UPnP and should consider plugin safety) only have certain effects and can't go any further beyond that.
