@@ -2,6 +2,8 @@
 
 ### The risks of hosting your own server, or of renting a server, are talked about on this page. The majority of people never deal with these risks, so you don't have to worry that much, but it's worth mentioning for some people.
 
+### This also isn't any legal advice, it's simply my best knowledge.
+
 ## Safety when Downloading Mods and Plugins
 
 If you only run vanilla Minecraft, then you won't get malware from that.
@@ -10,11 +12,11 @@ If you're using Paper or Spigot, make sure to only download safe plugins from wi
 
 Modrinth, SpigotMC, and Bukkit.org are all places where they check for viruses, however it can't be a guarantee.
 
-## Alternatives to multiple plugins
+## A safer alternative to having many plugins
 
 If you want just one plugin that can do the most things with the least amount of risks, I recommend [Skript](https://github.com/SkriptLang/Skript) and then downloading some scripts for /spawn, /tpa, etc. Almost anything that can be done with a plugin can be done using a "skript".
 
-By default, Skript files (.sk) can't access any files on your computer or the Java Virtual Machine (JVM), so if you use Skript without addons, you are essentially sandboxing your server off from danger, and making sure custom code that runs can only change the gameplay experience, not your PC.
+By default, Skript files (.sk) can't access any files on your computer or the Java Virtual Machine (JVM), so if you use Skript without addons, you are keeping your server safer from danger, and making sure custom code that runs can only change the gameplay experience, not your PC.
 
 You can also run a Docker instance, VirtualBox, or another virtual machine if Skript isn't your choice and you'd like to be extra safe with plugins.
 
