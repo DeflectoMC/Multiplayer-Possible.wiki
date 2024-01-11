@@ -38,9 +38,10 @@ You can also run a Docker instance, VirtualBox, or another virtual machine if Sk
 
 **UPnP is a commonly talked about alternative, however it has been covered by experts as being a major security risk, and I don't recommend it at all.** The protocol itself is broken, and it is disabled by default on most wifis for a reason. **Don't use it at all (it's probably disabled for you too)**.
 
-Port forwarding allows any bot on the internet to join your server's network, which could potentially leave your wifi open to temporary denial of service attacks. However, that's about the only main risk to port forwarding when it comes to using it for video game ports; and it works without users needing to run programs to join. Port forwarding is more secure than UPnP, however you would need to get the network admin to port forward.
-
-Connection wise, using Multiplayer-Possible is safer than port forwarding as only the players you specifically allow to join can connect. Multiplayer-Possible also does not require any special access or network admin privileges; it works based off of internet fundamentals that let you connect to places outside your home in the first place.
+Port forwarding:
+- Port forwarding allows any bot on the internet to join your server's network, which could potentially leave your wifi open to temporary denial of service attacks. However, that's about the only main risk to port forwarding when it comes to using it for video game ports; and it works without users needing to run programs to join. 
+- Port forwarding for video games only on proper ports like 25565 is much more secure than UPnP, however you would need to get the network admin in order to port forward.
+- **Connection wise, using Multiplayer-Possible is safer than port forwarding** as only the players you specifically allow to join can connect. Multiplayer-Possible also does not require any special access or network admin privileges; it works based off of internet fundamentals that let you connect to places outside your home in the first place.
 
 You can also use a tunneling service, like ngrok or pinggy.io.
 
