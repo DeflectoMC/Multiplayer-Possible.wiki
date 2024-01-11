@@ -1,3 +1,5 @@
+# These are general safety tips when running a Minecraft server.
+
 Table of Contents:
 
 Part A: Local Network Tips
@@ -49,7 +51,7 @@ Port forwarding allows **anyone on the internet to connect to a specific port th
 
 There are only ~4.294 billion IPv4 addresses in the entire world.
 
-That's a number small enough that a computer could loop through in a reasonable amount of time.
+That's a number small enough that a computer could loop through if given enough time.
 
 It has been in the news that a griefing group had invented a bot which checked every IP address on the internet for port 25565, the default port of Minecraft.
 
@@ -63,19 +65,13 @@ Distributed Denial of Service (DDoS) is when multiple bots all try to join your 
 
 ## 3. How using Multiplayer-Possible is safer than port forwarding
 
-If you don't enable port forwarding, you remain immune to port scanners, and mostly immune to Distributed Denial of Service, even if someone manages to get ahold of your IP.
+If you don't enable port forwarding, you remain immune to port scanners, and mostly immune to Distributed Denial of Service, even if someone manages to get ahold of your IP. Your router will automatically block random bots on the internet the moment they try to connect, as it always does when port forwarding isn't enabled.
 
-Your router will automatically block any bots the moment they try to connect, as it always does when port forwarding isn't enabled.
+Instead of asking that you reduce your wifi's network restrictions for multiplayer, potentially exposing yourself to bots, Multiplayer-Possible works well within those existing restrictions.
 
-Instead of asking that you reduce network restrictions for multiplayer, Multiplayer-Possible works well within those restrictions.
+The current version lets you temporarily open a connection from one port on your computer to one port on your friend's computer. Once you quit the program, the connection ends and the port closes. You can thus quickly disable access at any time.
 
-The current version lets you temporarily open a connection from one port on your computer to one port on your friend's computer.
-
-Once you quit the program, the connection ends and the port closes. You can thus quickly disable access at any time.
-
-This port is essentially randomly chosen based on the nickname you and your friend agree on, and comes in the range of 20,000-60,000.
-
-If an outsider on a different IP address than you and your friend learned of your IP and nickname, they would not be able to connect, as you are only allowing one IP address (your friend's) on a specific port to join.
+This port is essentially randomly chosen based on the nickname you and your friend agree on, and comes in the range of 20,000-60,000. If an outsider on a different IP address than you and your friend learned of your IP and nickname, they would not be able to connect, as you are only allowing one IP address (your friend's) on a specific port to join.
 
 If that doesn't make sense, it's essentially a private one-off connection instead of allowing anyone in the whole wide world to join. Much safer for you and your family!
 
