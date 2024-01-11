@@ -51,7 +51,7 @@ It has the most people playing on it currently, with 41,000 players online accor
 
 I recommend it for a small group of friends, but not a public server that needs to be up for longer than that.
 
-**Note: If you are using an external hosting service, make sure not to give out your server's console password to strangers.**
+### Note: If you are using an external hosting service, make sure not to give out your server's console password to strangers.
 
 It's sad enough to say, but I've seen people occasionally telling me how they got locked out of a server they're renting because someone changed their password.
 
