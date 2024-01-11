@@ -63,4 +63,4 @@ These are risks that every server owner has to know about, however there are sti
 
 Risks can vary from major to minor, and just because there is "a risk" doesn't mean it's not limited in what it can do. The majority of these risks mentioned only have certain effects and can't go any further beyond that.
 
-The two exceptions are the risks of using UPnP, and the risks of downloading unsafe plugins.
+The two exceptions are the risks of using UPnP, and the risks of downloading unsafe plugins. Those are much more serious risks that you've got to be careful about.
