@@ -4,13 +4,21 @@
 
 ### This also isn't any legal or "expert" advice, it's simply my best knowledge.
 
-### I'm writing this because I know normally some people haven't ever hosted servers at home (or in general for that matter), and thus some people may need to familiarize themselves with the safety measures involved.
+**I'm writing this because I know normally some people haven't ever hosted servers at home (or in general for that matter), and thus some people may need to familiarize themselves with the safety measures involved.**
+
+### **If you run vanilla Minecraft with Multiplayer-Possible, you avoid all of the risks mentioned on this page besides someone knowing your IP address.** 
+
+Which is normally fine, and can be obtained very easily by any website these days. However if you are concerned about someone using your IP to find your rough approximate location, you can use a safe and trusted VPN which will hide your IP address and give you a different one.
+
+If you have a trustworthy friend such as a family member, there is no issue in telling them your IP address.
+
+It only presents a problem if the person wants to scare you with some "extra info" which is really quite common these days and shouldn't scare you at all.
 
 ## Safety when Downloading Mods and Plugins
 
 If you only run vanilla Minecraft, then you can't really get malware from that by itself unless you followed a phishing link and decided to install something.
 
-If you're using Paper or Spigot, make sure to only download safe plugins from widely trusted sources. Those are more serious, which is why you've got to be careful.
+**If you're using Paper or Spigot, make sure to only download safe plugins from widely trusted sources.**
 
 Modrinth, SpigotMC, and Bukkit.org are all places where they check for viruses or otherwise bad code, however it can't be a guarantee.
 
@@ -22,7 +30,7 @@ You can decompile Multiplayer-Possible as well if you want, though it is safe to
 
 Stuff like Runtime.getRuntime().exec(), file access, etc. are all things you may want to understand why they are there for.
 
-Code that downloads a file, such as using an InputStream, onto your computer is something I'd highly recommend that you review before using.
+Code that downloads a file onto your computer (such as using an InputStream and java.nio.Files) is something I'd highly recommend that you review why it's doing that before using said mod/plugin.
 
 ## A safer alternative to having many plugins
 
