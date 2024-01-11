@@ -4,6 +4,8 @@
 
 ### This also isn't any legal or "expert" advice, it's simply my best knowledge.
 
+### I'm writing this because I know normally people don't host servers at home, and thus some people may need to familiarize themselves with the safety measures involved.
+
 ## Safety when Downloading Mods and Plugins
 
 If you only run vanilla Minecraft, then you can't really get malware from that by itself unless you followed a phishing link and decided to install something.
@@ -11,6 +13,16 @@ If you only run vanilla Minecraft, then you can't really get malware from that b
 If you're using Paper or Spigot, make sure to only download safe plugins from widely trusted sources. Those are more serious, which is why you've got to be careful.
 
 Modrinth, SpigotMC, and Bukkit.org are all places where they check for viruses or otherwise bad code, however it can't be a guarantee.
+
+## How to decompile a plugin, mod, or other jar file's source code
+
+You can see the inner workings of most .jar files by sending them to https://decompiler.com. This will take the unreadable jar files and give you more readable source code.
+
+You can decompile Multiplayer-Possible as well if you want, though it is safe to use.
+
+Stuff like Runtime.getRuntime().exec(), file access, etc. are all things you may want to understand why they are there for.
+
+Code that downloads a file, such as using an InputStream, onto your computer is something I'd highly recommend that you review before using.
 
 ## A safer alternative to having many plugins
 
@@ -63,4 +75,4 @@ These are risks that every server owner has to know about, however there are sti
 
 Risks can vary from major to minor, and just because there is "a risk" doesn't mean it's not limited in what it can do. The majority of these risks mentioned only have certain effects and can't go any further beyond that.
 
-The two exceptions are the risks of using UPnP, and the risks of downloading unsafe plugins. Those are much more serious risks that you've got to be careful about.
+The two exceptions are the risks of enabling UPnP, and the risks of downloading unsafe plugins. Those are much more serious risks that could compromise your overall security if you're not careful about it.
