@@ -1,6 +1,6 @@
 # A note:
 
-### The risks of hosting your own server, or of renting a server, are talked about on this page. The majority of people never deal with these risks, so you don't have to worry that much, it's just for your information.
+### The risks of hosting your own server, or of renting a server, are talked about on this page. The majority of people never deal with these risks, so you don't have to worry that much, but it's worth mentioning for some people.
 
 ## Safety when Downloading Mods and Plugins
 
