@@ -4,7 +4,7 @@
 
 ### This also isn't any legal or "expert" advice, it's simply my best knowledge.
 
-### I'm writing this because I know normally people don't host servers at home, and thus some people may need to familiarize themselves with the safety measures involved.
+### I'm writing this because I know normally some people haven't ever hosted servers at home (or in general for that matter), and thus some people may need to familiarize themselves with the safety measures involved.
 
 ## Safety when Downloading Mods and Plugins
 
