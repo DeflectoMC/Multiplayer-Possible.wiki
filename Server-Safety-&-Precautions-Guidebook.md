@@ -8,7 +8,7 @@
 
 If you only run vanilla Minecraft, then you can't really get malware from that by itself unless you followed a phishing link and decided to install something.
 
-If you're using Paper or Spigot, make sure to only download safe plugins from widely trusted sources.
+If you're using Paper or Spigot, make sure to only download safe plugins from widely trusted sources. Those are more serious, which is why you've got to be careful.
 
 Modrinth, SpigotMC, and Bukkit.org are all places where they check for viruses or otherwise bad code, however it can't be a guarantee.
 
